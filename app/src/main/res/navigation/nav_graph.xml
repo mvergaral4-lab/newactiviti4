@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.newactiviti4.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/clientesFragment"
+        android:name="com.example.newactiviti4.ClientesFragment"
+        android:label="Clientes"
+        tools:layout="@layout/fragment_clientes">
+        <action
+            android:id="@+id/action_clientes_to_detalle"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/productosFragment"
+        android:name="com.example.newactiviti4.ProductosFragment"
+        android:label="Productos"
+        tools:layout="@layout/fragment_productos" />
+
+    <fragment
+        android:id="@+id/noticiasFragment"
+        android:name="com.example.newactiviti4.NoticiasFragment"
+        android:label="Noticias"
+        tools:layout="@layout/fragment_noticias" />
+
+    <fragment
+        android:id="@+id/revistasFragment"
+        android:name="com.example.newactiviti4.RevistasFragment"
+        android:label="Revistas"
+        tools:layout="@layout/fragment_revistas" />
+
+    <fragment
+        android:id="@+id/videosFragment"
+        android:name="com.example.newactiviti4.VideosFragment"
+        android:label="Videos"
+        tools:layout="@layout/fragment_videos" />
+
+    <fragment
+        android:id="@+id/tiktokFragment"
+        android:name="com.example.newactiviti4.TikTokFragment"
+        android:label="TikTok"
+        tools:layout="@layout/fragment_tiktok" />
+
+    <fragment
+        android:id="@+id/detalleFragment"
+        android:name="com.example.newactiviti4.DetalleFragment"
+        android:label="Detalle"
+        tools:layout="@layout/fragment_detalle" />
+
+</navigation>
